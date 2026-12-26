@@ -1,0 +1,871 @@
+4 libc-top-half/musl/src/exit/exit.c <start>
+4 dlmalloc/src/dlmalloc.c __libc_calloc __libc_free __libc_malloc aligned_alloc calloc free malloc malloc_usable_size posix_memalign realloc
+4 fts/musl-fts/fts.c fts_children fts_close fts_open fts_read fts_set
+4 libc-bottom-half/cloudlibc/src/libc/dirent/closedir.c closedir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/dirfd.c dirfd
+4 libc-bottom-half/cloudlibc/src/libc/dirent/fdclosedir.c fdclosedir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/fdopendir.c fdopendir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/opendirat.c __wasilibc_nocwd_opendirat
+4 libc-bottom-half/cloudlibc/src/libc/dirent/readdir.c readdir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/rewinddir.c rewinddir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/scandirat.c __wasilibc_nocwd_scandirat
+4 libc-bottom-half/cloudlibc/src/libc/dirent/seekdir.c seekdir
+4 libc-bottom-half/cloudlibc/src/libc/dirent/telldir.c telldir
+4 libc-bottom-half/cloudlibc/src/libc/errno/errno.c errno
+4 libc-bottom-half/cloudlibc/src/libc/fcntl/fcntl.c fcntl
+4 libc-bottom-half/cloudlibc/src/libc/fcntl/openat.c __wasilibc_nocwd_openat_nomode
+4 libc-bottom-half/cloudlibc/src/libc/fcntl/posix_fadvise.c posix_fadvise
+4 libc-bottom-half/cloudlibc/src/libc/fcntl/posix_fallocate.c posix_fallocate
+4 libc-bottom-half/cloudlibc/src/libc/poll/poll.c poll
+4 libc-bottom-half/cloudlibc/src/libc/sched/sched_yield.c sched_yield
+4 libc-bottom-half/cloudlibc/src/libc/stdio/renameat.c __wasilibc_nocwd_renameat
+4 libc-bottom-half/cloudlibc/src/libc/stdlib/_Exit.c _Exit _exit
+4 libc-bottom-half/cloudlibc/src/libc/sys/ioctl/ioctl.c ioctl
+4 libc-bottom-half/cloudlibc/src/libc/sys/select/pselect.c pselect
+4 libc-bottom-half/cloudlibc/src/libc/sys/select/select.c select
+4 libc-bottom-half/cloudlibc/src/libc/sys/stat/fstat.c fstat
+4 libc-bottom-half/cloudlibc/src/libc/sys/stat/fstatat.c __wasilibc_nocwd_fstatat
+4 libc-bottom-half/cloudlibc/src/libc/sys/stat/futimens.c futimens
+4 libc-bottom-half/cloudlibc/src/libc/sys/stat/mkdirat.c __wasilibc_nocwd_mkdirat_nomode
+4 libc-bottom-half/cloudlibc/src/libc/sys/stat/utimensat.c __wasilibc_nocwd_utimensat
+4 libc-bottom-half/cloudlibc/src/libc/sys/time/gettimeofday.c gettimeofday
+4 libc-bottom-half/cloudlibc/src/libc/sys/uio/preadv.c preadv
+4 libc-bottom-half/cloudlibc/src/libc/sys/uio/pwritev.c pwritev
+4 libc-bottom-half/cloudlibc/src/libc/sys/uio/readv.c readv
+4 libc-bottom-half/cloudlibc/src/libc/sys/uio/writev.c writev
+4 libc-bottom-half/cloudlibc/src/libc/time/CLOCK_MONOTONIC.c _CLOCK_MONOTONIC
+4 libc-bottom-half/cloudlibc/src/libc/time/CLOCK_REALTIME.c _CLOCK_REALTIME
+4 libc-bottom-half/cloudlibc/src/libc/time/clock_getres.c clock_getres
+4 libc-bottom-half/cloudlibc/src/libc/time/clock_gettime.c __clock_gettime clock_gettime
+4 libc-bottom-half/cloudlibc/src/libc/time/clock_nanosleep.c __clock_nanosleep clock_nanosleep
+4 libc-bottom-half/cloudlibc/src/libc/time/nanosleep.c nanosleep
+4 libc-bottom-half/cloudlibc/src/libc/time/time.c time
+4 libc-bottom-half/cloudlibc/src/libc/unistd/faccessat.c __wasilibc_nocwd_faccessat
+4 libc-bottom-half/cloudlibc/src/libc/unistd/fdatasync.c fdatasync
+4 libc-bottom-half/cloudlibc/src/libc/unistd/fsync.c fsync
+4 libc-bottom-half/cloudlibc/src/libc/unistd/ftruncate.c ftruncate
+4 libc-bottom-half/cloudlibc/src/libc/unistd/linkat.c __wasilibc_nocwd_linkat
+4 libc-bottom-half/cloudlibc/src/libc/unistd/lseek.c __lseek lseek
+4 libc-bottom-half/cloudlibc/src/libc/unistd/pread.c pread
+4 libc-bottom-half/cloudlibc/src/libc/unistd/pwrite.c pwrite
+4 libc-bottom-half/cloudlibc/src/libc/unistd/read.c read
+4 libc-bottom-half/cloudlibc/src/libc/unistd/readlinkat.c __wasilibc_nocwd_readlinkat
+4 libc-bottom-half/cloudlibc/src/libc/unistd/sleep.c sleep
+4 libc-bottom-half/cloudlibc/src/libc/unistd/symlinkat.c __wasilibc_nocwd_symlinkat
+4 libc-bottom-half/cloudlibc/src/libc/unistd/unlinkat.c unlinkat
+4 libc-bottom-half/cloudlibc/src/libc/unistd/usleep.c usleep
+4 libc-bottom-half/cloudlibc/src/libc/unistd/write.c write
+4 libc-bottom-half/sources/__errno_location.c __errno_location
+4 libc-bottom-half/sources/__main_void.c __main_void
+4 libc-bottom-half/sources/__wasilibc_dt.c __wasilibc_dttoif __wasilibc_iftodt
+4 libc-bottom-half/sources/__wasilibc_environ.c __wasilibc_get_environ
+4 libc-bottom-half/sources/__wasilibc_fd_renumber.c __wasilibc_fd_renumber __wasilibc_populate_preopens close
+4 libc-bottom-half/sources/__wasilibc_initialize_environ.c __wasilibc_deinitialize_environ __wasilibc_ensure_environ __wasilibc_environ __wasilibc_initialize_environ __wasilibc_maybe_reinitialize_environ_eagerly
+4 libc-bottom-half/sources/__wasilibc_real.c __wasi_args_get __wasi_args_sizes_get __wasi_clock_res_get __wasi_clock_time_get __wasi_environ_get __wasi_environ_sizes_get __wasi_fd_advise __wasi_fd_allocate __wasi_fd_close __wasi_fd_datasync __wasi_fd_fdstat_get __wasi_fd_fdstat_set_flags __wasi_fd_fdstat_set_rights __wasi_fd_filestat_get __wasi_fd_filestat_set_size __wasi_fd_filestat_set_times __wasi_fd_pread __wasi_fd_prestat_dir_name __wasi_fd_prestat_get __wasi_fd_pwrite __wasi_fd_read __wasi_fd_readdir __wasi_fd_renumber __wasi_fd_seek __wasi_fd_sync __wasi_fd_tell __wasi_fd_write __wasi_path_create_directory __wasi_path_filestat_get __wasi_path_filestat_set_times __wasi_path_link __wasi_path_open __wasi_path_readlink __wasi_path_remove_directory __wasi_path_rename __wasi_path_symlink __wasi_path_unlink_file __wasi_poll_oneoff __wasi_proc_exit __wasi_random_get __wasi_sched_yield __wasi_sock_accept __wasi_sock_recv __wasi_sock_send __wasi_sock_shutdown
+4 libc-bottom-half/sources/__wasilibc_report_error.c __wasilibc_report_error __wasilibc_report_errorf
+4 libc-bottom-half/sources/__wasilibc_rmdirat.c __wasilibc_nocwd___wasilibc_rmdirat
+4 libc-bottom-half/sources/__wasilibc_tell.c __wasilibc_tell
+4 libc-bottom-half/sources/__wasilibc_unlinkat.c __wasilibc_nocwd___wasilibc_unlinkat
+4 libc-bottom-half/sources/abort.c abort
+4 libc-bottom-half/sources/at_fdcwd.c __wasilibc_rmdirat __wasilibc_unlinkat faccessat fstatat linkat mkdirat openat opendirat readlinkat renameat scandirat symlinkat utimensat
+4 libc-bottom-half/sources/chdir.c chdir
+4 libc-bottom-half/sources/complex-builtins.c cimag cimagf cimagl creal crealf creall
+4 libc-bottom-half/sources/dup.c __dup3 dup dup2 dup3
+4 libc-bottom-half/sources/environ.c __wasilibc_environ __wasilibc_maybe_reinitialize_environ_eagerly _environ environ
+4 libc-bottom-half/sources/errno.c __EINVAL __ENOMEM
+4 libc-bottom-half/sources/getcwd.c __wasilibc_cwd __wasilibc_cwd_mallocd __wasilibc_find_relpath_alloc getcwd
+4 libc-bottom-half/sources/getentropy.c __getentropy getentropy
+4 libc-bottom-half/sources/isatty.c __isatty isatty
+4 libc-bottom-half/sources/math/fmin-fmax.c fmax fmaxf fmin fminf
+4 libc-bottom-half/sources/math/math-builtins.c ceil ceilf copysign copysignf fabs fabsf floor floorf nearbyint nearbyintf rint rintf sqrt sqrtf trunc truncf
+4 libc-bottom-half/sources/pipe.c pipe pipe2
+4 libc-bottom-half/sources/posix.c __wasilibc_access __wasilibc_link __wasilibc_link_newat __wasilibc_link_oldat __wasilibc_open_nomode __wasilibc_rename_newat __wasilibc_rename_oldat __wasilibc_stat __wasilibc_utimens access chmod fchmod fchmodat fstatvfs link lstat mkdir open opendir readlink remove rename rmdir scandir stat statvfs symlink unlink utime utimes
+4 libc-bottom-half/sources/ppoll.c ppoll
+4 libc-bottom-half/sources/preopens.c __wasilibc_find_abspath __wasilibc_find_relpath __wasilibc_populate_preopens __wasilibc_register_preopened_fd __wasilibc_reset_preopens
+4 libc-bottom-half/sources/reallocarray.c __reallocarray reallocarray
+4 libc-bottom-half/sources/sbrk.c sbrk
+4 libc-bottom-half/sources/truncate.c truncate
+4 libc-bottom-half/sources/utf8.c __wasilibc_utf8_abort_current __wasilibc_utf8_reset __wasilibc_utf8_write __wasilibc_validate_utf8
+4 libc-bottom-half/cloudlibc/src/libc/sys/socket/getsockopt.c getsockopt
+4 libc-bottom-half/cloudlibc/src/libc/sys/socket/recv.c recv
+4 libc-bottom-half/cloudlibc/src/libc/sys/socket/send.c send
+4 libc-bottom-half/cloudlibc/src/libc/sys/socket/shutdown.c shutdown
+4 libc-bottom-half/sources/accept-wasip1.c accept accept4
+4 libc-bottom-half/clocks/clock.c __clock clock
+4 libc-bottom-half/clocks/getrusage.c getrusage
+4 libc-bottom-half/clocks/times.c times
+4 libc-bottom-half/mman/mman.c mmap mprotect munmap
+4 libc-bottom-half/getpid/getpid.c getpid
+4 libc-top-half/musl/src/signal/psignal.c psignal
+4 libc-top-half/musl/src/string/strsignal.c strsignal
+4 libc-bottom-half/signal/signal.c __SIG_ERR __SIG_IGN __sysv_signal bsd_signal raise signal
+4 libc-top-half/musl/src/dirent/alphasort.c alphasort alphasort64
+4 libc-top-half/musl/src/dirent/versionsort.c versionsort versionsort64
+4 libc-top-half/musl/src/env/__init_tls.c __init_tp
+4 libc-top-half/musl/src/env/__stack_chk_fail.c __init_ssp __stack_chk_fail __stack_chk_fail_local __stack_chk_guard
+4 libc-top-half/musl/src/env/clearenv.c __env_rm_add clearenv
+4 libc-top-half/musl/src/env/getenv.c getenv
+4 libc-top-half/musl/src/env/putenv.c __env_rm_add __putenv putenv
+4 libc-top-half/musl/src/env/setenv.c __env_rm_add setenv
+4 libc-top-half/musl/src/env/unsetenv.c __env_rm_add unsetenv
+4 libc-top-half/musl/src/errno/strerror.c __strerror_l strerror strerror_l
+4 libc-top-half/musl/src/exit/assert.c __assert_fail
+4 libc-top-half/musl/src/exit/at_quick_exit.c __funcs_on_quick_exit at_quick_exit
+4 libc-top-half/musl/src/exit/atexit.c __cxa_atexit __cxa_finalize __funcs_on_exit atexit
+4 libc-top-half/musl/src/exit/exit.c __funcs_on_exit __stdio_exit __wasm_call_dtors exit
+4 libc-top-half/musl/src/exit/quick_exit.c __funcs_on_quick_exit quick_exit
+4 libc-top-half/musl/src/fcntl/creat.c creat creat64
+4 libc-top-half/musl/src/fenv/fegetexceptflag.c fegetexceptflag
+4 libc-top-half/musl/src/fenv/feholdexcept.c feholdexcept
+4 libc-top-half/musl/src/fenv/fenv.c __fesetround feclearexcept fegetenv fegetround feraiseexcept fesetenv fetestexcept
+4 libc-top-half/musl/src/fenv/fesetexceptflag.c fesetexceptflag
+4 libc-top-half/musl/src/fenv/fesetround.c fesetround
+4 libc-top-half/musl/src/fenv/feupdateenv.c feupdateenv
+4 libc-top-half/musl/src/internal/defsysinfo.c __sysinfo
+4 libc-top-half/musl/src/internal/intscan.c __intscan
+4 libc-top-half/musl/src/internal/libc.c __hwcap __libc __progname __progname_full program_invocation_name program_invocation_short_name
+4 libc-top-half/musl/src/internal/shgetc.c __shgetc __shlim
+4 libc-top-half/musl/src/legacy/getpagesize.c getpagesize
+4 libc-top-half/musl/src/misc/a64l.c a64l l64a
+4 libc-top-half/musl/src/misc/basename.c __xpg_basename basename
+4 libc-top-half/musl/src/misc/dirname.c dirname
+4 libc-top-half/musl/src/misc/ffs.c ffs
+4 libc-top-half/musl/src/misc/ffsl.c ffsl
+4 libc-top-half/musl/src/misc/ffsll.c ffsll
+4 libc-top-half/musl/src/misc/fmtmsg.c fmtmsg
+4 libc-top-half/musl/src/misc/getdomainname.c getdomainname
+4 libc-top-half/musl/src/misc/gethostid.c gethostid
+4 libc-top-half/musl/src/misc/getopt.c __getopt_msg __optpos __optreset __posix_getopt getopt optarg opterr optind optopt optreset
+4 libc-top-half/musl/src/misc/getopt_long.c getopt_long getopt_long_only
+4 libc-top-half/musl/src/misc/getsubopt.c getsubopt
+4 libc-top-half/musl/src/misc/nftw.c nftw nftw64
+4 libc-top-half/musl/src/misc/realpath.c realpath
+4 libc-top-half/musl/src/misc/uname.c uname
+4 libc-top-half/musl/src/network/htonl.c htonl
+4 libc-top-half/musl/src/network/htons.c htons
+4 libc-top-half/musl/src/network/in6addr_any.c in6addr_any
+4 libc-top-half/musl/src/network/in6addr_loopback.c in6addr_loopback
+4 libc-top-half/musl/src/network/inet_addr.c inet_addr
+4 libc-top-half/musl/src/network/inet_aton.c __inet_aton inet_aton
+4 libc-top-half/musl/src/network/inet_legacy.c inet_lnaof inet_makeaddr inet_netof inet_network
+4 libc-top-half/musl/src/network/inet_ntoa.c inet_ntoa
+4 libc-top-half/musl/src/network/inet_ntop.c inet_ntop
+4 libc-top-half/musl/src/network/inet_pton.c inet_pton
+4 libc-top-half/musl/src/network/ntohl.c ntohl
+4 libc-top-half/musl/src/network/ntohs.c ntohs
+4 libc-top-half/musl/src/stat/futimesat.c __futimesat futimesat
+4 libc-top-half/musl/src/thread/common/__lock.c __lock __unlock
+4 libc-top-half/musl/src/thread/common/__wait.c __futexwait __wait __wake
+4 libc-top-half/musl/src/thread/common/__timedwait.c __timedwait __timedwait_cp
+4 libc-top-half/musl/src/thread/common/default_attr.c __default_guardsize __default_stacksize
+4 libc-top-half/musl/src/thread/common/pthread_attr_destroy.c pthread_attr_destroy
+4 libc-top-half/musl/src/thread/common/pthread_attr_get.c pthread_attr_getdetachstate pthread_attr_getguardsize pthread_attr_getschedparam pthread_attr_getstack pthread_attr_getstacksize pthread_barrierattr_getpshared pthread_condattr_getclock pthread_condattr_getpshared pthread_mutexattr_getprotocol pthread_mutexattr_getpshared pthread_mutexattr_getrobust pthread_mutexattr_gettype pthread_rwlockattr_getpshared
+4 libc-top-half/musl/src/thread/common/pthread_attr_init.c pthread_attr_init
+4 libc-top-half/musl/src/thread/common/pthread_attr_setdetachstate.c pthread_attr_setdetachstate
+4 libc-top-half/musl/src/thread/common/pthread_attr_setguardsize.c pthread_attr_setguardsize
+4 libc-top-half/musl/src/thread/common/pthread_attr_setschedparam.c pthread_attr_setschedparam
+4 libc-top-half/musl/src/thread/common/pthread_attr_setstack.c pthread_attr_setstack
+4 libc-top-half/musl/src/thread/common/pthread_attr_setstacksize.c pthread_attr_setstacksize
+4 libc-top-half/musl/src/thread/common/pthread_barrierattr_destroy.c pthread_barrierattr_destroy
+4 libc-top-half/musl/src/thread/common/pthread_barrierattr_init.c pthread_barrierattr_init
+4 libc-top-half/musl/src/thread/common/pthread_barrierattr_setpshared.c pthread_barrierattr_setpshared
+4 libc-top-half/musl/src/thread/common/pthread_barrier_wait.c pthread_barrier_wait
+4 libc-top-half/musl/src/thread/common/pthread_barrier_destroy.c pthread_barrier_destroy
+4 libc-top-half/musl/src/thread/common/pthread_barrier_init.c pthread_barrier_init
+4 libc-top-half/musl/src/thread/common/pthread_cancel.c pthread_cancel
+4 libc-top-half/musl/src/thread/common/pthread_cleanup_push.c __do_cleanup_pop __do_cleanup_push _pthread_cleanup_pop _pthread_cleanup_push
+4 libc-top-half/musl/src/thread/common/pthread_condattr_destroy.c pthread_condattr_destroy
+4 libc-top-half/musl/src/thread/common/pthread_condattr_init.c pthread_condattr_init
+4 libc-top-half/musl/src/thread/common/pthread_condattr_setclock.c pthread_condattr_setclock
+4 libc-top-half/musl/src/thread/common/pthread_condattr_setpshared.c pthread_condattr_setpshared
+4 libc-top-half/musl/src/thread/common/pthread_equal.c pthread_equal thrd_equal
+4 libc-top-half/musl/src/thread/common/pthread_getattr_np.c pthread_getattr_np
+4 libc-top-half/musl/src/thread/common/pthread_getspecific.c pthread_getspecific tss_get
+4 libc-top-half/musl/src/thread/common/pthread_key_create.c __pthread_key_create __pthread_key_delete __pthread_tsd_main __pthread_tsd_run_dtors __pthread_tsd_size __tl_lock __tl_unlock pthread_key_create pthread_key_delete
+4 libc-top-half/musl/src/thread/common/pthread_mutex_destroy.c pthread_mutex_destroy
+4 libc-top-half/musl/src/thread/common/pthread_mutex_init.c pthread_mutex_init
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_destroy.c pthread_mutexattr_destroy
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_init.c pthread_mutexattr_init
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_setprotocol.c pthread_mutexattr_setprotocol
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_setpshared.c pthread_mutexattr_setpshared
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_setrobust.c pthread_mutexattr_setrobust
+4 libc-top-half/musl/src/thread/common/pthread_mutexattr_settype.c pthread_mutexattr_settype
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_destroy.c pthread_rwlock_destroy
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_init.c pthread_rwlock_init
+4 libc-top-half/musl/src/thread/common/pthread_rwlockattr_destroy.c pthread_rwlockattr_destroy
+4 libc-top-half/musl/src/thread/common/pthread_rwlockattr_init.c pthread_rwlockattr_init
+4 libc-top-half/musl/src/thread/common/pthread_rwlockattr_setpshared.c pthread_rwlockattr_setpshared
+4 libc-top-half/musl/src/thread/common/pthread_self.c __wasilibc_pthread_self pthread_self thrd_current
+4 libc-top-half/musl/src/thread/common/pthread_setcancelstate.c __pthread_setcancelstate pthread_setcancelstate
+4 libc-top-half/musl/src/thread/common/pthread_setcanceltype.c pthread_setcanceltype
+4 libc-top-half/musl/src/thread/common/pthread_setspecific.c pthread_setspecific
+4 libc-top-half/musl/src/thread/common/pthread_spin_destroy.c pthread_spin_destroy
+4 libc-top-half/musl/src/thread/common/pthread_spin_init.c pthread_spin_init
+4 libc-top-half/musl/src/thread/common/pthread_testcancel.c __pthread_testcancel __testcancel pthread_testcancel
+4 libc-top-half/musl/src/thread/common/pthread_cond_broadcast.c pthread_cond_broadcast
+4 libc-top-half/musl/src/thread/common/pthread_cond_destroy.c pthread_cond_destroy
+4 libc-top-half/musl/src/thread/common/pthread_cond_init.c pthread_cond_init
+4 libc-top-half/musl/src/thread/common/pthread_cond_signal.c pthread_cond_signal
+4 libc-top-half/musl/src/thread/common/pthread_cond_timedwait.c __private_cond_signal __pthread_cond_timedwait pthread_cond_timedwait
+4 libc-top-half/musl/src/thread/common/pthread_cond_wait.c pthread_cond_wait
+4 libc-top-half/musl/src/thread/common/pthread_mutex_consistent.c pthread_mutex_consistent
+4 libc-top-half/musl/src/thread/common/pthread_mutex_getprioceiling.c pthread_mutex_getprioceiling
+4 libc-top-half/musl/src/thread/common/pthread_mutex_setprioceiling.c pthread_mutex_setprioceiling
+4 libc-top-half/musl/src/thread/common/pthread_mutex_lock.c __pthread_mutex_lock pthread_mutex_lock
+4 libc-top-half/musl/src/thread/common/pthread_mutex_timedlock.c __pthread_mutex_timedlock pthread_mutex_timedlock
+4 libc-top-half/musl/src/thread/common/pthread_mutex_trylock.c __pthread_mutex_trylock __pthread_mutex_trylock_owner pthread_mutex_trylock
+4 libc-top-half/musl/src/thread/common/pthread_mutex_unlock.c __pthread_mutex_unlock pthread_mutex_unlock
+4 libc-top-half/musl/src/thread/common/pthread_once.c __pthread_once __pthread_once_full pthread_once
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_rdlock.c __pthread_rwlock_rdlock pthread_rwlock_rdlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_timedrdlock.c __pthread_rwlock_timedrdlock pthread_rwlock_timedrdlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_timedwrlock.c __pthread_rwlock_timedwrlock pthread_rwlock_timedwrlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_tryrdlock.c __pthread_rwlock_tryrdlock pthread_rwlock_tryrdlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_trywrlock.c __pthread_rwlock_trywrlock pthread_rwlock_trywrlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_unlock.c __pthread_rwlock_unlock pthread_rwlock_unlock
+4 libc-top-half/musl/src/thread/common/pthread_rwlock_wrlock.c __pthread_rwlock_wrlock pthread_rwlock_wrlock
+4 libc-top-half/musl/src/thread/common/pthread_spin_lock.c pthread_spin_lock
+4 libc-top-half/musl/src/thread/common/pthread_spin_trylock.c pthread_spin_trylock
+4 libc-top-half/musl/src/thread/common/pthread_spin_unlock.c pthread_spin_unlock
+4 libc-top-half/musl/src/thread/common/pthread_setconcurrency.c pthread_setconcurrency
+4 libc-top-half/musl/src/thread/common/mtx_destroy.c mtx_destroy
+4 libc-top-half/musl/src/thread/common/mtx_init.c mtx_init
+4 libc-top-half/musl/src/thread/common/mtx_lock.c mtx_lock
+4 libc-top-half/musl/src/thread/common/mtx_timedlock.c mtx_timedlock
+4 libc-top-half/musl/src/thread/common/mtx_trylock.c mtx_trylock
+4 libc-top-half/musl/src/thread/common/thrd_sleep.c thrd_sleep
+4 libc-top-half/musl/src/thread/common/thrd_join.c thrd_join
+4 libc-top-half/musl/src/thread/common/thrd_yield.c thrd_yield
+4 libc-top-half/musl/src/thread/common/sem_destroy.c sem_destroy
+4 libc-top-half/musl/src/thread/common/sem_getvalue.c sem_getvalue
+4 libc-top-half/musl/src/thread/common/sem_init.c sem_init
+4 libc-top-half/musl/src/thread/common/sem_post.c sem_post
+4 libc-top-half/musl/src/thread/common/sem_timedwait.c sem_timedwait
+4 libc-top-half/musl/src/thread/common/sem_trywait.c sem_trywait
+4 libc-top-half/musl/src/thread/common/sem_wait.c sem_wait
+4 libc-top-half/musl/src/thread/common/sem_open.c __sem_open_lockptr sem_close sem_open
+4 libc-top-half/musl/src/thread/common/lock_ptc.c __acquire_ptc __inhibit_ptc __release_ptc
+4 libc-top-half/musl/src/thread/common/pthread_getcpuclockid.c pthread_getcpuclockid
+4 libc-top-half/musl/src/thread/common/pthread_getschedparam.c pthread_getschedparam
+4 libc-top-half/musl/src/thread/common/pthread_setschedparam.c pthread_setschedparam
+4 libc-top-half/musl/src/thread/common/pthread_setschedprio.c pthread_setschedprio
+4 libc-top-half/musl/src/time/__month_to_secs.c __month_to_secs
+4 libc-top-half/musl/src/time/__secs_to_tm.c __secs_to_tm
+4 libc-top-half/musl/src/time/__tm_to_secs.c __tm_to_secs
+4 libc-top-half/musl/src/time/__tz.c __daylight __secs_to_zone __timezone __tm_to_tzname __tzname __tzname_to_isdst daylight timezone tzname tzset
+4 libc-top-half/musl/src/time/__utc.c __utc
+4 libc-top-half/musl/src/time/__year_to_secs.c __year_to_secs
+4 libc-top-half/musl/src/time/asctime.c asctime
+4 libc-top-half/musl/src/time/asctime_r.c __asctime_r asctime_r
+4 libc-top-half/musl/src/time/ctime.c ctime
+4 libc-top-half/musl/src/time/ctime_r.c ctime_r
+4 libc-top-half/musl/src/time/difftime.c difftime
+4 libc-top-half/musl/src/time/ftime.c ftime
+4 libc-top-half/musl/src/time/getdate.c getdate getdate_err
+4 libc-top-half/musl/src/time/gmtime.c gmtime
+4 libc-top-half/musl/src/time/gmtime_r.c __gmtime_r gmtime_r
+4 libc-top-half/musl/src/time/localtime.c localtime
+4 libc-top-half/musl/src/time/localtime_r.c __localtime_r localtime_r
+4 libc-top-half/musl/src/time/mktime.c mktime
+4 libc-top-half/musl/src/time/strftime.c __strftime_fmt_1 __strftime_l strftime strftime_l
+4 libc-top-half/musl/src/time/strptime.c strptime
+4 libc-top-half/musl/src/time/timegm.c timegm
+4 libc-top-half/musl/src/time/timespec_get.c timespec_get
+4 libc-top-half/musl/src/time/wcsftime.c __wcsftime_l wcsftime wcsftime_l
+4 libc-top-half/musl/src/unistd/gethostname.c gethostname
+4 libc-top-half/musl/src/unistd/posix_close.c posix_close
+4 libc-top-half/sources/arc4random.c arc4random arc4random_buf arc4random_uniform
+4 libc-top-half/musl/src/complex/__cexp.c __ldexp_cexp
+4 libc-top-half/musl/src/complex/__cexpf.c __ldexp_cexpf
+4 libc-top-half/musl/src/complex/cabs.c cabs
+4 libc-top-half/musl/src/complex/cabsf.c cabsf
+4 libc-top-half/musl/src/complex/cabsl.c cabsl
+4 libc-top-half/musl/src/complex/cacos.c cacos
+4 libc-top-half/musl/src/complex/cacosf.c cacosf
+4 libc-top-half/musl/src/complex/cacosh.c cacosh
+4 libc-top-half/musl/src/complex/cacoshf.c cacoshf
+4 libc-top-half/musl/src/complex/cacoshl.c cacoshl
+4 libc-top-half/musl/src/complex/cacosl.c cacosl
+4 libc-top-half/musl/src/complex/carg.c carg
+4 libc-top-half/musl/src/complex/cargf.c cargf
+4 libc-top-half/musl/src/complex/cargl.c cargl
+4 libc-top-half/musl/src/complex/casin.c casin
+4 libc-top-half/musl/src/complex/casinf.c casinf
+4 libc-top-half/musl/src/complex/casinh.c casinh
+4 libc-top-half/musl/src/complex/casinhf.c casinhf
+4 libc-top-half/musl/src/complex/casinhl.c casinhl
+4 libc-top-half/musl/src/complex/casinl.c casinl
+4 libc-top-half/musl/src/complex/catan.c catan
+4 libc-top-half/musl/src/complex/catanf.c catanf
+4 libc-top-half/musl/src/complex/catanh.c catanh
+4 libc-top-half/musl/src/complex/catanhf.c catanhf
+4 libc-top-half/musl/src/complex/catanhl.c catanhl
+4 libc-top-half/musl/src/complex/catanl.c catanl
+4 libc-top-half/musl/src/complex/ccos.c ccos
+4 libc-top-half/musl/src/complex/ccosf.c ccosf
+4 libc-top-half/musl/src/complex/ccosh.c ccosh
+4 libc-top-half/musl/src/complex/ccoshf.c ccoshf
+4 libc-top-half/musl/src/complex/ccoshl.c ccoshl
+4 libc-top-half/musl/src/complex/ccosl.c ccosl
+4 libc-top-half/musl/src/complex/cexp.c cexp
+4 libc-top-half/musl/src/complex/cexpf.c cexpf
+4 libc-top-half/musl/src/complex/cexpl.c cexpl
+4 libc-top-half/musl/src/complex/clog.c clog
+4 libc-top-half/musl/src/complex/clogf.c clogf
+4 libc-top-half/musl/src/complex/clogl.c clogl
+4 libc-top-half/musl/src/complex/conj.c conj
+4 libc-top-half/musl/src/complex/conjf.c conjf
+4 libc-top-half/musl/src/complex/conjl.c conjl
+4 libc-top-half/musl/src/complex/cpow.c cpow
+4 libc-top-half/musl/src/complex/cpowf.c cpowf
+4 libc-top-half/musl/src/complex/cpowl.c cpowl
+4 libc-top-half/musl/src/complex/cproj.c cproj
+4 libc-top-half/musl/src/complex/cprojf.c cprojf
+4 libc-top-half/musl/src/complex/cprojl.c cprojl
+4 libc-top-half/musl/src/complex/csin.c csin
+4 libc-top-half/musl/src/complex/csinf.c csinf
+4 libc-top-half/musl/src/complex/csinh.c csinh
+4 libc-top-half/musl/src/complex/csinhf.c csinhf
+4 libc-top-half/musl/src/complex/csinhl.c csinhl
+4 libc-top-half/musl/src/complex/csinl.c csinl
+4 libc-top-half/musl/src/complex/csqrt.c csqrt
+4 libc-top-half/musl/src/complex/csqrtf.c csqrtf
+4 libc-top-half/musl/src/complex/csqrtl.c csqrtl
+4 libc-top-half/musl/src/complex/ctan.c ctan
+4 libc-top-half/musl/src/complex/ctanf.c ctanf
+4 libc-top-half/musl/src/complex/ctanh.c ctanh
+4 libc-top-half/musl/src/complex/ctanhf.c ctanhf
+4 libc-top-half/musl/src/complex/ctanhl.c ctanhl
+4 libc-top-half/musl/src/complex/ctanl.c ctanl
+4 libc-top-half/musl/src/conf/confstr.c confstr
+4 libc-top-half/musl/src/conf/fpathconf.c fpathconf
+4 libc-top-half/musl/src/conf/legacy.c get_avphys_pages get_nprocs get_nprocs_conf get_phys_pages
+4 libc-top-half/musl/src/conf/pathconf.c pathconf
+4 libc-top-half/musl/src/conf/sysconf.c sysconf
+4 libc-top-half/musl/src/crypt/crypt.c crypt
+4 libc-top-half/musl/src/crypt/crypt_blowfish.c __crypt_blowfish
+4 libc-top-half/musl/src/crypt/crypt_des.c __crypt_des __des_setkey __do_des
+4 libc-top-half/musl/src/crypt/crypt_md5.c __crypt_md5
+4 libc-top-half/musl/src/crypt/crypt_r.c __crypt_r crypt_r
+4 libc-top-half/musl/src/crypt/crypt_sha256.c __crypt_sha256
+4 libc-top-half/musl/src/crypt/crypt_sha512.c __crypt_sha512
+4 libc-top-half/musl/src/crypt/encrypt.c encrypt setkey
+4 libc-top-half/musl/src/ctype/__ctype_b_loc.c __ctype_b_loc
+4 libc-top-half/musl/src/ctype/__ctype_get_mb_cur_max.c __ctype_get_mb_cur_max
+4 libc-top-half/musl/src/ctype/__ctype_tolower_loc.c __ctype_tolower_loc
+4 libc-top-half/musl/src/ctype/__ctype_toupper_loc.c __ctype_toupper_loc
+4 libc-top-half/musl/src/ctype/isalnum.c __isalnum_l isalnum isalnum_l
+4 libc-top-half/musl/src/ctype/isalpha.c __isalpha_l isalpha isalpha_l
+4 libc-top-half/musl/src/ctype/isascii.c isascii
+4 libc-top-half/musl/src/ctype/isblank.c __isblank_l isblank isblank_l
+4 libc-top-half/musl/src/ctype/iscntrl.c __iscntrl_l iscntrl iscntrl_l
+4 libc-top-half/musl/src/ctype/isdigit.c __isdigit_l isdigit isdigit_l
+4 libc-top-half/musl/src/ctype/isgraph.c __isgraph_l isgraph isgraph_l
+4 libc-top-half/musl/src/ctype/islower.c __islower_l islower islower_l
+4 libc-top-half/musl/src/ctype/isprint.c __isprint_l isprint isprint_l
+4 libc-top-half/musl/src/ctype/ispunct.c __ispunct_l ispunct ispunct_l
+4 libc-top-half/musl/src/ctype/isspace.c __isspace_l isspace isspace_l
+4 libc-top-half/musl/src/ctype/isupper.c __isupper_l isupper isupper_l
+4 libc-top-half/musl/src/ctype/iswalnum.c __iswalnum_l iswalnum iswalnum_l
+4 libc-top-half/musl/src/ctype/iswalpha.c __iswalpha_l iswalpha iswalpha_l
+4 libc-top-half/musl/src/ctype/iswblank.c __iswblank_l iswblank iswblank_l
+4 libc-top-half/musl/src/ctype/iswcntrl.c __iswcntrl_l iswcntrl iswcntrl_l
+4 libc-top-half/musl/src/ctype/iswctype.c __iswctype_l __wctype_l iswctype iswctype_l wctype wctype_l
+4 libc-top-half/musl/src/ctype/iswdigit.c __iswdigit_l iswdigit iswdigit_l
+4 libc-top-half/musl/src/ctype/iswgraph.c __iswgraph_l iswgraph iswgraph_l
+4 libc-top-half/musl/src/ctype/iswlower.c __iswlower_l iswlower iswlower_l
+4 libc-top-half/musl/src/ctype/iswprint.c __iswprint_l iswprint iswprint_l
+4 libc-top-half/musl/src/ctype/iswpunct.c __iswpunct_l iswpunct iswpunct_l
+4 libc-top-half/musl/src/ctype/iswspace.c __iswspace_l iswspace iswspace_l
+4 libc-top-half/musl/src/ctype/iswupper.c __iswupper_l iswupper iswupper_l
+4 libc-top-half/musl/src/ctype/iswxdigit.c __iswxdigit_l iswxdigit iswxdigit_l
+4 libc-top-half/musl/src/ctype/isxdigit.c __isxdigit_l isxdigit isxdigit_l
+4 libc-top-half/musl/src/ctype/toascii.c toascii
+4 libc-top-half/musl/src/ctype/tolower.c __tolower_l tolower tolower_l
+4 libc-top-half/musl/src/ctype/toupper.c __toupper_l toupper toupper_l
+4 libc-top-half/musl/src/ctype/towctrans.c __towlower_l __towupper_l towlower towlower_l towupper towupper_l
+4 libc-top-half/musl/src/ctype/wcswidth.c wcswidth
+4 libc-top-half/musl/src/ctype/wctrans.c __towctrans_l __wctrans_l towctrans towctrans_l wctrans wctrans_l
+4 libc-top-half/musl/src/ctype/wcwidth.c wcwidth
+4 libc-top-half/musl/src/locale/__lctrans.c __lctrans __lctrans_cur __lctrans_impl
+4 libc-top-half/musl/src/locale/__mo_lookup.c __mo_lookup
+4 libc-top-half/musl/src/locale/c_locale.c __c_dot_utf8 __c_dot_utf8_locale __c_locale
+4 libc-top-half/musl/src/locale/catclose.c catclose
+4 libc-top-half/musl/src/locale/catgets.c catgets
+4 libc-top-half/musl/src/locale/catopen.c catopen
+4 libc-top-half/musl/src/locale/duplocale.c __duplocale duplocale
+4 libc-top-half/musl/src/locale/freelocale.c __freelocale freelocale
+4 libc-top-half/musl/src/locale/iconv.c iconv iconv_open
+4 libc-top-half/musl/src/locale/iconv_close.c iconv_close
+4 libc-top-half/musl/src/locale/langinfo.c __nl_langinfo __nl_langinfo_l nl_langinfo nl_langinfo_l
+4 libc-top-half/musl/src/locale/locale_map.c __get_locale __lctrans_impl
+4 libc-top-half/musl/src/locale/localeconv.c localeconv
+4 libc-top-half/musl/src/locale/newlocale.c __loc_is_allocated __newlocale newlocale
+4 libc-top-half/musl/src/locale/pleval.c __pleval
+4 libc-top-half/musl/src/locale/setlocale.c setlocale
+4 libc-top-half/musl/src/locale/strcoll.c __strcoll_l strcoll strcoll_l
+4 libc-top-half/musl/src/locale/strfmon.c strfmon strfmon_l
+4 libc-top-half/musl/src/locale/strtod_l.c __strtod_l __strtof_l __strtold_l strtod_l strtof_l strtold_l
+4 libc-top-half/musl/src/locale/strxfrm.c __strxfrm_l strxfrm strxfrm_l
+4 libc-top-half/musl/src/locale/uselocale.c __uselocale uselocale
+4 libc-top-half/musl/src/locale/wcscoll.c __wcscoll_l wcscoll wcscoll_l
+4 libc-top-half/musl/src/locale/wcsxfrm.c __wcsxfrm_l wcsxfrm wcsxfrm_l
+4 libc-top-half/musl/src/math/__cos.c __cos
+4 libc-top-half/musl/src/math/__cosdf.c __cosdf
+4 libc-top-half/musl/src/math/__cosl.c __cosl
+4 libc-top-half/musl/src/math/__expo2.c __expo2
+4 libc-top-half/musl/src/math/__expo2f.c __expo2f
+4 libc-top-half/musl/src/math/__invtrigl.c __invtrigl_R __pio2_hi __pio2_lo
+4 libc-top-half/musl/src/math/__math_divzero.c __math_divzero
+4 libc-top-half/musl/src/math/__math_divzerof.c __math_divzerof
+4 libc-top-half/musl/src/math/__math_invalid.c __math_invalid
+4 libc-top-half/musl/src/math/__math_invalidf.c __math_invalidf
+4 libc-top-half/musl/src/math/__math_invalidl.c __math_invalidl
+4 libc-top-half/musl/src/math/__math_oflow.c __math_oflow
+4 libc-top-half/musl/src/math/__math_oflowf.c __math_oflowf
+4 libc-top-half/musl/src/math/__math_uflow.c __math_uflow
+4 libc-top-half/musl/src/math/__math_uflowf.c __math_uflowf
+4 libc-top-half/musl/src/math/__math_xflow.c __math_xflow
+4 libc-top-half/musl/src/math/__math_xflowf.c __math_xflowf
+4 libc-top-half/musl/src/math/__polevll.c __p1evll __polevll
+4 libc-top-half/musl/src/math/__rem_pio2.c __rem_pio2
+4 libc-top-half/musl/src/math/__rem_pio2_large.c __rem_pio2_large
+4 libc-top-half/musl/src/math/__rem_pio2f.c __rem_pio2f
+4 libc-top-half/musl/src/math/__rem_pio2l.c __rem_pio2l
+4 libc-top-half/musl/src/math/__sin.c __sin
+4 libc-top-half/musl/src/math/__sindf.c __sindf
+4 libc-top-half/musl/src/math/__sinl.c __sinl
+4 libc-top-half/musl/src/math/__tan.c __tan
+4 libc-top-half/musl/src/math/__tandf.c __tandf
+4 libc-top-half/musl/src/math/__tanl.c __tanl
+4 libc-top-half/musl/src/math/acos.c acos
+4 libc-top-half/musl/src/math/acosf.c acosf
+4 libc-top-half/musl/src/math/acosh.c acosh
+4 libc-top-half/musl/src/math/acoshf.c acoshf
+4 libc-top-half/musl/src/math/acoshl.c acoshl
+4 libc-top-half/musl/src/math/acosl.c acosl
+4 libc-top-half/musl/src/math/asin.c asin
+4 libc-top-half/musl/src/math/asinf.c asinf
+4 libc-top-half/musl/src/math/asinh.c asinh
+4 libc-top-half/musl/src/math/asinhf.c asinhf
+4 libc-top-half/musl/src/math/asinhl.c asinhl
+4 libc-top-half/musl/src/math/asinl.c asinl
+4 libc-top-half/musl/src/math/atan.c atan
+4 libc-top-half/musl/src/math/atan2.c atan2
+4 libc-top-half/musl/src/math/atan2f.c atan2f
+4 libc-top-half/musl/src/math/atan2l.c atan2l
+4 libc-top-half/musl/src/math/atanf.c atanf
+4 libc-top-half/musl/src/math/atanh.c atanh
+4 libc-top-half/musl/src/math/atanhf.c atanhf
+4 libc-top-half/musl/src/math/atanhl.c atanhl
+4 libc-top-half/musl/src/math/atanl.c atanl
+4 libc-top-half/musl/src/math/cbrt.c cbrt
+4 libc-top-half/musl/src/math/cbrtf.c cbrtf
+4 libc-top-half/musl/src/math/cbrtl.c cbrtl
+4 libc-top-half/musl/src/math/ceill.c ceill
+4 libc-top-half/musl/src/math/copysignl.c copysignl
+4 libc-top-half/musl/src/math/cos.c cos
+4 libc-top-half/musl/src/math/cosf.c cosf
+4 libc-top-half/musl/src/math/cosh.c cosh
+4 libc-top-half/musl/src/math/coshf.c coshf
+4 libc-top-half/musl/src/math/coshl.c coshl
+4 libc-top-half/musl/src/math/cosl.c cosl
+4 libc-top-half/musl/src/math/erf.c erf erfc
+4 libc-top-half/musl/src/math/erff.c erfcf erff
+4 libc-top-half/musl/src/math/erfl.c erfcl erfl
+4 libc-top-half/musl/src/math/exp.c exp
+4 libc-top-half/musl/src/math/exp10.c exp10 pow10
+4 libc-top-half/musl/src/math/exp10f.c exp10f pow10f
+4 libc-top-half/musl/src/math/exp10l.c exp10l pow10l
+4 libc-top-half/musl/src/math/exp2.c exp2
+4 libc-top-half/musl/src/math/exp2f.c exp2f
+4 libc-top-half/musl/src/math/exp2f_data.c __exp2f_data
+4 libc-top-half/musl/src/math/exp2l.c exp2l
+4 libc-top-half/musl/src/math/exp_data.c __exp_data
+4 libc-top-half/musl/src/math/expf.c expf
+4 libc-top-half/musl/src/math/expl.c expl
+4 libc-top-half/musl/src/math/expm1.c expm1
+4 libc-top-half/musl/src/math/expm1f.c expm1f
+4 libc-top-half/musl/src/math/expm1l.c expm1l
+4 libc-top-half/musl/src/math/fabsl.c fabsl
+4 libc-top-half/musl/src/math/fdim.c fdim
+4 libc-top-half/musl/src/math/fdimf.c fdimf
+4 libc-top-half/musl/src/math/fdiml.c fdiml
+4 libc-top-half/musl/src/math/finite.c finite
+4 libc-top-half/musl/src/math/finitef.c finitef
+4 libc-top-half/musl/src/math/floorl.c floorl
+4 libc-top-half/musl/src/math/fma.c fma
+4 libc-top-half/musl/src/math/fmaf.c fmaf
+4 libc-top-half/musl/src/math/fmal.c fmal
+4 libc-top-half/musl/src/math/fmaxl.c fmaxl
+4 libc-top-half/musl/src/math/fminl.c fminl
+4 libc-top-half/musl/src/math/fmod.c fmod
+4 libc-top-half/musl/src/math/fmodf.c fmodf
+4 libc-top-half/musl/src/math/fmodl.c fmodl
+4 libc-top-half/musl/src/math/frexp.c frexp
+4 libc-top-half/musl/src/math/frexpf.c frexpf
+4 libc-top-half/musl/src/math/frexpl.c frexpl
+4 libc-top-half/musl/src/math/hypot.c hypot
+4 libc-top-half/musl/src/math/hypotf.c hypotf
+4 libc-top-half/musl/src/math/hypotl.c hypotl
+4 libc-top-half/musl/src/math/ilogb.c ilogb
+4 libc-top-half/musl/src/math/ilogbf.c ilogbf
+4 libc-top-half/musl/src/math/ilogbl.c ilogbl
+4 libc-top-half/musl/src/math/j0.c j0 y0
+4 libc-top-half/musl/src/math/j0f.c j0f y0f
+4 libc-top-half/musl/src/math/j1.c j1 y1
+4 libc-top-half/musl/src/math/j1f.c j1f y1f
+4 libc-top-half/musl/src/math/jn.c jn yn
+4 libc-top-half/musl/src/math/jnf.c jnf ynf
+4 libc-top-half/musl/src/math/ldexp.c ldexp
+4 libc-top-half/musl/src/math/ldexpf.c ldexpf
+4 libc-top-half/musl/src/math/ldexpl.c ldexpl
+4 libc-top-half/musl/src/math/lgamma.c lgamma
+4 libc-top-half/musl/src/math/lgamma_r.c __lgamma_r lgamma_r
+4 libc-top-half/musl/src/math/lgammaf.c lgammaf
+4 libc-top-half/musl/src/math/lgammaf_r.c __lgammaf_r lgammaf_r
+4 libc-top-half/musl/src/math/lgammal.c __lgammal_r lgammal lgammal_r
+4 libc-top-half/musl/src/math/llrint.c llrint
+4 libc-top-half/musl/src/math/llrintf.c llrintf
+4 libc-top-half/musl/src/math/llrintl.c llrintl
+4 libc-top-half/musl/src/math/llround.c llround
+4 libc-top-half/musl/src/math/llroundf.c llroundf
+4 libc-top-half/musl/src/math/llroundl.c llroundl
+4 libc-top-half/musl/src/math/log.c log
+4 libc-top-half/musl/src/math/log10.c log10
+4 libc-top-half/musl/src/math/log10f.c log10f
+4 libc-top-half/musl/src/math/log10l.c log10l
+4 libc-top-half/musl/src/math/log1p.c log1p
+4 libc-top-half/musl/src/math/log1pf.c log1pf
+4 libc-top-half/musl/src/math/log1pl.c log1pl
+4 libc-top-half/musl/src/math/log2.c log2
+4 libc-top-half/musl/src/math/log2_data.c __log2_data
+4 libc-top-half/musl/src/math/log2f.c log2f
+4 libc-top-half/musl/src/math/log2f_data.c __log2f_data
+4 libc-top-half/musl/src/math/log2l.c log2l
+4 libc-top-half/musl/src/math/log_data.c __log_data
+4 libc-top-half/musl/src/math/logb.c logb
+4 libc-top-half/musl/src/math/logbf.c logbf
+4 libc-top-half/musl/src/math/logbl.c logbl
+4 libc-top-half/musl/src/math/logf.c logf
+4 libc-top-half/musl/src/math/logf_data.c __logf_data
+4 libc-top-half/musl/src/math/logl.c logl
+4 libc-top-half/musl/src/math/lrint.c lrint
+4 libc-top-half/musl/src/math/lrintf.c lrintf
+4 libc-top-half/musl/src/math/lrintl.c lrintl
+4 libc-top-half/musl/src/math/lround.c lround
+4 libc-top-half/musl/src/math/lroundf.c lroundf
+4 libc-top-half/musl/src/math/lroundl.c lroundl
+4 libc-top-half/musl/src/math/modf.c modf
+4 libc-top-half/musl/src/math/modff.c modff
+4 libc-top-half/musl/src/math/modfl.c modfl
+4 libc-top-half/musl/src/math/nan.c nan
+4 libc-top-half/musl/src/math/nanf.c nanf
+4 libc-top-half/musl/src/math/nanl.c nanl
+4 libc-top-half/musl/src/math/nearbyintl.c nearbyintl
+4 libc-top-half/musl/src/math/nextafter.c nextafter
+4 libc-top-half/musl/src/math/nextafterf.c nextafterf
+4 libc-top-half/musl/src/math/nextafterl.c nextafterl
+4 libc-top-half/musl/src/math/nexttoward.c nexttoward
+4 libc-top-half/musl/src/math/nexttowardf.c nexttowardf
+4 libc-top-half/musl/src/math/nexttowardl.c nexttowardl
+4 libc-top-half/musl/src/math/pow.c pow
+4 libc-top-half/musl/src/math/pow_data.c __pow_log_data
+4 libc-top-half/musl/src/math/powf.c powf
+4 libc-top-half/musl/src/math/powf_data.c __powf_log2_data
+4 libc-top-half/musl/src/math/powl.c powl
+4 libc-top-half/musl/src/math/remainder.c drem remainder
+4 libc-top-half/musl/src/math/remainderf.c dremf remainderf
+4 libc-top-half/musl/src/math/remainderl.c remainderl
+4 libc-top-half/musl/src/math/remquo.c remquo
+4 libc-top-half/musl/src/math/remquof.c remquof
+4 libc-top-half/musl/src/math/remquol.c remquol
+4 libc-top-half/musl/src/math/rintl.c rintl
+4 libc-top-half/musl/src/math/round.c round
+4 libc-top-half/musl/src/math/roundf.c roundf
+4 libc-top-half/musl/src/math/roundl.c roundl
+4 libc-top-half/musl/src/math/scalb.c scalb
+4 libc-top-half/musl/src/math/scalbf.c scalbf
+4 libc-top-half/musl/src/math/scalbln.c scalbln
+4 libc-top-half/musl/src/math/scalblnf.c scalblnf
+4 libc-top-half/musl/src/math/scalblnl.c scalblnl
+4 libc-top-half/musl/src/math/scalbn.c scalbn
+4 libc-top-half/musl/src/math/scalbnf.c scalbnf
+4 libc-top-half/musl/src/math/scalbnl.c scalbnl
+4 libc-top-half/musl/src/math/signgam.c __signgam signgam
+4 libc-top-half/musl/src/math/significand.c significand
+4 libc-top-half/musl/src/math/significandf.c significandf
+4 libc-top-half/musl/src/math/sin.c sin
+4 libc-top-half/musl/src/math/sincos.c sincos
+4 libc-top-half/musl/src/math/sincosf.c sincosf
+4 libc-top-half/musl/src/math/sincosl.c sincosl
+4 libc-top-half/musl/src/math/sinf.c sinf
+4 libc-top-half/musl/src/math/sinh.c sinh
+4 libc-top-half/musl/src/math/sinhf.c sinhf
+4 libc-top-half/musl/src/math/sinhl.c sinhl
+4 libc-top-half/musl/src/math/sinl.c sinl
+4 libc-top-half/musl/src/math/sqrt_data.c __rsqrt_tab
+4 libc-top-half/musl/src/math/sqrtl.c sqrtl
+4 libc-top-half/musl/src/math/tan.c tan
+4 libc-top-half/musl/src/math/tanf.c tanf
+4 libc-top-half/musl/src/math/tanh.c tanh
+4 libc-top-half/musl/src/math/tanhf.c tanhf
+4 libc-top-half/musl/src/math/tanhl.c tanhl
+4 libc-top-half/musl/src/math/tanl.c tanl
+4 libc-top-half/musl/src/math/tgamma.c tgamma
+4 libc-top-half/musl/src/math/tgammaf.c tgammaf
+4 libc-top-half/musl/src/math/tgammal.c tgammal
+4 libc-top-half/musl/src/math/truncl.c truncl
+4 libc-top-half/musl/src/multibyte/btowc.c btowc
+4 libc-top-half/musl/src/multibyte/c16rtomb.c c16rtomb
+4 libc-top-half/musl/src/multibyte/c32rtomb.c c32rtomb
+4 libc-top-half/musl/src/multibyte/internal.c __fsmu8
+4 libc-top-half/musl/src/multibyte/mblen.c mblen
+4 libc-top-half/musl/src/multibyte/mbrlen.c mbrlen
+4 libc-top-half/musl/src/multibyte/mbrtoc16.c mbrtoc16
+4 libc-top-half/musl/src/multibyte/mbrtoc32.c mbrtoc32
+4 libc-top-half/musl/src/multibyte/mbrtowc.c mbrtowc
+4 libc-top-half/musl/src/multibyte/mbsinit.c mbsinit
+4 libc-top-half/musl/src/multibyte/mbsnrtowcs.c mbsnrtowcs
+4 libc-top-half/musl/src/multibyte/mbsrtowcs.c mbsrtowcs
+4 libc-top-half/musl/src/multibyte/mbstowcs.c mbstowcs
+4 libc-top-half/musl/src/multibyte/mbtowc.c mbtowc
+4 libc-top-half/musl/src/multibyte/wcrtomb.c wcrtomb
+4 libc-top-half/musl/src/multibyte/wcsnrtombs.c wcsnrtombs
+4 libc-top-half/musl/src/multibyte/wcsrtombs.c wcsrtombs
+4 libc-top-half/musl/src/multibyte/wcstombs.c wcstombs
+4 libc-top-half/musl/src/multibyte/wctob.c wctob
+4 libc-top-half/musl/src/multibyte/wctomb.c wctomb
+4 libc-top-half/musl/src/prng/__rand48_step.c __rand48_step
+4 libc-top-half/musl/src/prng/__seed48.c __seed48
+4 libc-top-half/musl/src/prng/drand48.c drand48 erand48
+4 libc-top-half/musl/src/prng/lcong48.c lcong48
+4 libc-top-half/musl/src/prng/lrand48.c lrand48 nrand48
+4 libc-top-half/musl/src/prng/mrand48.c jrand48 mrand48
+4 libc-top-half/musl/src/prng/rand.c rand srand
+4 libc-top-half/musl/src/prng/rand_r.c rand_r
+4 libc-top-half/musl/src/prng/random.c initstate random setstate srandom
+4 libc-top-half/musl/src/prng/seed48.c seed48
+4 libc-top-half/musl/src/prng/srand48.c srand48
+4 libc-top-half/musl/src/regex/fnmatch.c fnmatch
+4 libc-top-half/musl/src/regex/glob.c glob glob64 globfree globfree64
+4 libc-top-half/musl/src/regex/regcomp.c regcomp regfree
+4 libc-top-half/musl/src/regex/regerror.c regerror
+4 libc-top-half/musl/src/regex/regexec.c regexec
+4 libc-top-half/musl/src/regex/tre-mem.c __tre_mem_alloc_impl __tre_mem_destroy __tre_mem_new_impl
+4 libc-top-half/musl/src/search/hsearch.c hcreate hcreate_r hdestroy hdestroy_r hsearch hsearch_r
+4 libc-top-half/musl/src/search/insque.c insque remque
+4 libc-top-half/musl/src/search/lsearch.c lfind lsearch
+4 libc-top-half/musl/src/search/tdelete.c tdelete
+4 libc-top-half/musl/src/search/tdestroy.c tdestroy
+4 libc-top-half/musl/src/search/tfind.c tfind
+4 libc-top-half/musl/src/search/tsearch.c __tsearch_balance tsearch
+4 libc-top-half/musl/src/search/twalk.c twalk
+4 libc-top-half/musl/src/stdio/__fclose_ca.c __fclose_ca
+4 libc-top-half/musl/src/stdio/__fdopen.c __fdopen fdopen
+4 libc-top-half/musl/src/stdio/__fmodeflags.c __fmodeflags
+4 libc-top-half/musl/src/stdio/__fopen_rb_ca.c __fopen_rb_ca
+4 libc-top-half/musl/src/stdio/__lockfile.c __lockfile __unlockfile
+4 libc-top-half/musl/src/stdio/__overflow.c __overflow
+4 libc-top-half/musl/src/stdio/__stdio_close.c __stdio_close
+4 libc-top-half/musl/src/stdio/__stdio_exit.c __stderr_used __stdin_used __stdio_exit __stdio_exit_needed __stdout_used
+4 libc-top-half/musl/src/stdio/__stdio_read.c __stdio_read
+4 libc-top-half/musl/src/stdio/__stdio_seek.c __stdio_seek
+4 libc-top-half/musl/src/stdio/__stdio_write.c __stdio_write
+4 libc-top-half/musl/src/stdio/__stdout_write.c __stdout_write
+4 libc-top-half/musl/src/stdio/__toread.c __toread __toread_needs_stdio_exit
+4 libc-top-half/musl/src/stdio/__towrite.c __towrite __towrite_needs_stdio_exit
+4 libc-top-half/musl/src/stdio/__uflow.c __uflow
+4 libc-top-half/musl/src/stdio/asprintf.c asprintf
+4 libc-top-half/musl/src/stdio/clearerr.c clearerr clearerr_unlocked
+4 libc-top-half/musl/src/stdio/dprintf.c dprintf
+4 libc-top-half/musl/src/stdio/ext.c __fbufsize __flbf __fpending __fpurge __freadable __freading __fsetlocking __fwritable __fwriting _flushlbf fpurge
+4 libc-top-half/musl/src/stdio/ext2.c __freadahead __freadptr __freadptrinc __fseterr
+4 libc-top-half/musl/src/stdio/fclose.c __unlist_locked_file fclose
+4 libc-top-half/musl/src/stdio/feof.c _IO_feof_unlocked feof feof_unlocked
+4 libc-top-half/musl/src/stdio/ferror.c _IO_ferror_unlocked ferror ferror_unlocked
+4 libc-top-half/musl/src/stdio/fflush.c __stderr_used __stdout_used fflush fflush_unlocked
+4 libc-top-half/musl/src/stdio/fgetc.c fgetc
+4 libc-top-half/musl/src/stdio/fgetln.c fgetln
+4 libc-top-half/musl/src/stdio/fgetpos.c fgetpos fgetpos64
+4 libc-top-half/musl/src/stdio/fgets.c fgets fgets_unlocked
+4 libc-top-half/musl/src/stdio/fgetwc.c __fgetwc_unlocked fgetwc fgetwc_unlocked getwc_unlocked
+4 libc-top-half/musl/src/stdio/fgetws.c fgetws fgetws_unlocked
+4 libc-top-half/musl/src/stdio/fileno.c fileno fileno_unlocked
+4 libc-top-half/musl/src/stdio/flockfile.c flockfile
+4 libc-top-half/musl/src/stdio/fmemopen.c fmemopen
+4 libc-top-half/musl/src/stdio/fopen.c fopen fopen64
+4 libc-top-half/musl/src/stdio/fopencookie.c fopencookie
+4 libc-top-half/musl/src/stdio/fprintf.c fprintf
+4 libc-top-half/musl/src/stdio/fputc.c fputc
+4 libc-top-half/musl/src/stdio/fputs.c fputs fputs_unlocked
+4 libc-top-half/musl/src/stdio/fputwc.c __fputwc_unlocked fputwc fputwc_unlocked putwc_unlocked
+4 libc-top-half/musl/src/stdio/fputws.c fputws fputws_unlocked
+4 libc-top-half/musl/src/stdio/fread.c fread fread_unlocked
+4 libc-top-half/musl/src/stdio/freopen.c freopen freopen64
+4 libc-top-half/musl/src/stdio/fscanf.c __isoc99_fscanf fscanf
+4 libc-top-half/musl/src/stdio/fseek.c __fseeko __fseeko_unlocked fseek fseeko fseeko64
+4 libc-top-half/musl/src/stdio/fsetpos.c fsetpos fsetpos64
+4 libc-top-half/musl/src/stdio/ftell.c __ftello __ftello_unlocked ftell ftello ftello64
+4 libc-top-half/musl/src/stdio/ftrylockfile.c __do_orphaned_stdio_locks __register_locked_file __unlist_locked_file ftrylockfile
+4 libc-top-half/musl/src/stdio/funlockfile.c funlockfile
+4 libc-top-half/musl/src/stdio/fwide.c fwide
+4 libc-top-half/musl/src/stdio/fwprintf.c fwprintf
+4 libc-top-half/musl/src/stdio/fwrite.c __fwritex fwrite fwrite_unlocked
+4 libc-top-half/musl/src/stdio/fwscanf.c __isoc99_fwscanf fwscanf
+4 libc-top-half/musl/src/stdio/getc.c _IO_getc getc
+4 libc-top-half/musl/src/stdio/getc_unlocked.c _IO_getc_unlocked fgetc_unlocked getc_unlocked
+4 libc-top-half/musl/src/stdio/getchar.c getchar
+4 libc-top-half/musl/src/stdio/getchar_unlocked.c getchar_unlocked
+4 libc-top-half/musl/src/stdio/getdelim.c __getdelim getdelim
+4 libc-top-half/musl/src/stdio/getline.c getline
+4 libc-top-half/musl/src/stdio/getw.c getw
+4 libc-top-half/musl/src/stdio/getwc.c getwc
+4 libc-top-half/musl/src/stdio/getwchar.c getwchar getwchar_unlocked
+4 libc-top-half/musl/src/stdio/ofl.c __ofl_lock __ofl_unlock
+4 libc-top-half/musl/src/stdio/ofl_add.c __ofl_add
+4 libc-top-half/musl/src/stdio/open_memstream.c open_memstream
+4 libc-top-half/musl/src/stdio/open_wmemstream.c open_wmemstream
+4 libc-top-half/musl/src/stdio/perror.c perror
+4 libc-top-half/musl/src/stdio/printf.c __small_printf iprintf printf
+4 libc-top-half/musl/src/stdio/putc.c _IO_putc putc
+4 libc-top-half/musl/src/stdio/putc_unlocked.c _IO_putc_unlocked fputc_unlocked putc_unlocked
+4 libc-top-half/musl/src/stdio/putchar.c putchar
+4 libc-top-half/musl/src/stdio/putchar_unlocked.c putchar_unlocked
+4 libc-top-half/musl/src/stdio/puts.c puts
+4 libc-top-half/musl/src/stdio/putw.c putw
+4 libc-top-half/musl/src/stdio/putwc.c putwc
+4 libc-top-half/musl/src/stdio/putwchar.c putwchar putwchar_unlocked
+4 libc-top-half/musl/src/stdio/rewind.c rewind
+4 libc-top-half/musl/src/stdio/scanf.c __isoc99_scanf scanf
+4 libc-top-half/musl/src/stdio/setbuf.c setbuf
+4 libc-top-half/musl/src/stdio/setbuffer.c setbuffer
+4 libc-top-half/musl/src/stdio/setlinebuf.c setlinebuf
+4 libc-top-half/musl/src/stdio/setvbuf.c setvbuf
+4 libc-top-half/musl/src/stdio/snprintf.c snprintf
+4 libc-top-half/musl/src/stdio/sprintf.c sprintf
+4 libc-top-half/musl/src/stdio/sscanf.c __isoc99_sscanf sscanf
+4 libc-top-half/musl/src/stdio/stderr.c __stderr_FILE __stderr_used stderr
+4 libc-top-half/musl/src/stdio/stdin.c __stdin_FILE __stdin_used stdin
+4 libc-top-half/musl/src/stdio/stdout.c __stdout_FILE __stdout_used stdout
+4 libc-top-half/musl/src/stdio/swprintf.c swprintf
+4 libc-top-half/musl/src/stdio/swscanf.c __isoc99_swscanf swscanf
+4 libc-top-half/musl/src/stdio/ungetc.c ungetc
+4 libc-top-half/musl/src/stdio/ungetwc.c ungetwc
+4 libc-top-half/musl/src/stdio/vasprintf.c vasprintf
+4 libc-top-half/musl/src/stdio/vdprintf.c vdprintf
+4 libc-top-half/musl/src/stdio/vfwscanf.c __isoc99_vfwscanf vfwscanf
+4 libc-top-half/musl/src/stdio/vprintf.c vprintf
+4 libc-top-half/musl/src/stdio/vscanf.c __isoc99_vscanf vscanf
+4 libc-top-half/musl/src/stdio/vsnprintf.c vsnprintf
+4 libc-top-half/musl/src/stdio/vsprintf.c vsprintf
+4 libc-top-half/musl/src/stdio/vsscanf.c __isoc99_vsscanf vsscanf
+4 libc-top-half/musl/src/stdio/vswprintf.c vswprintf
+4 libc-top-half/musl/src/stdio/vswscanf.c __isoc99_vswscanf vswscanf
+4 libc-top-half/musl/src/stdio/vwprintf.c vwprintf
+4 libc-top-half/musl/src/stdio/vwscanf.c __isoc99_vwscanf vwscanf
+4 libc-top-half/musl/src/stdio/wprintf.c wprintf
+4 libc-top-half/musl/src/stdio/wscanf.c __isoc99_wscanf wscanf
+4 libc-top-half/musl/src/stdlib/abs.c abs
+4 libc-top-half/musl/src/stdlib/atof.c atof
+4 libc-top-half/musl/src/stdlib/atoi.c atoi
+4 libc-top-half/musl/src/stdlib/atol.c atol
+4 libc-top-half/musl/src/stdlib/atoll.c atoll
+4 libc-top-half/musl/src/stdlib/bsearch.c bsearch
+4 libc-top-half/musl/src/stdlib/div.c div
+4 libc-top-half/musl/src/stdlib/ecvt.c ecvt
+4 libc-top-half/musl/src/stdlib/fcvt.c fcvt
+4 libc-top-half/musl/src/stdlib/gcvt.c gcvt
+4 libc-top-half/musl/src/stdlib/imaxabs.c imaxabs
+4 libc-top-half/musl/src/stdlib/imaxdiv.c imaxdiv
+4 libc-top-half/musl/src/stdlib/labs.c labs
+4 libc-top-half/musl/src/stdlib/ldiv.c ldiv
+4 libc-top-half/musl/src/stdlib/llabs.c llabs
+4 libc-top-half/musl/src/stdlib/lldiv.c lldiv
+4 libc-top-half/musl/src/stdlib/qsort.c __qsort_r qsort_r
+4 libc-top-half/musl/src/stdlib/qsort_nr.c qsort
+4 libc-top-half/musl/src/stdlib/strtol.c __strtoimax_internal __strtol_internal __strtoll_internal __strtoul_internal __strtoull_internal __strtoumax_internal strtoimax strtol strtoll strtoul strtoull strtoumax
+4 libc-top-half/musl/src/stdlib/wcstol.c wcstoimax wcstol wcstoll wcstoul wcstoull wcstoumax
+4 libc-top-half/musl/src/string/bcmp.c bcmp
+4 libc-top-half/musl/src/string/bcopy.c bcopy
+4 libc-top-half/musl/src/string/bzero.c bzero
+4 libc-top-half/musl/src/string/explicit_bzero.c explicit_bzero
+4 libc-top-half/musl/src/string/index.c index
+4 libc-top-half/musl/src/string/memccpy.c memccpy
+4 libc-top-half/musl/src/string/memchr.c memchr
+4 libc-top-half/musl/src/string/memcmp.c memcmp
+4 libc-top-half/musl/src/string/memmem.c memmem
+4 libc-top-half/musl/src/string/mempcpy.c mempcpy
+4 libc-top-half/musl/src/string/memrchr.c __memrchr memrchr
+4 libc-top-half/musl/src/string/rindex.c rindex
+4 libc-top-half/musl/src/string/stpcpy.c __stpcpy stpcpy
+4 libc-top-half/musl/src/string/stpncpy.c __stpncpy stpncpy
+4 libc-top-half/musl/src/string/strcasecmp.c __strcasecmp_l strcasecmp strcasecmp_l
+4 libc-top-half/musl/src/string/strcasestr.c strcasestr
+4 libc-top-half/musl/src/string/strcat.c strcat
+4 libc-top-half/musl/src/string/strchr.c strchr
+4 libc-top-half/musl/src/string/strchrnul.c __strchrnul strchrnul
+4 libc-top-half/musl/src/string/strcmp.c strcmp
+4 libc-top-half/musl/src/string/strcpy.c strcpy
+4 libc-top-half/musl/src/string/strcspn.c strcspn
+4 libc-top-half/musl/src/string/strdup.c strdup
+4 libc-top-half/musl/src/string/strerror_r.c __xpg_strerror_r strerror_r
+4 libc-top-half/musl/src/string/strlcat.c strlcat
+4 libc-top-half/musl/src/string/strlcpy.c strlcpy
+4 libc-top-half/musl/src/string/strlen.c strlen
+4 libc-top-half/musl/src/string/strncasecmp.c __strncasecmp_l strncasecmp strncasecmp_l
+4 libc-top-half/musl/src/string/strncat.c strncat
+4 libc-top-half/musl/src/string/strncmp.c strncmp
+4 libc-top-half/musl/src/string/strncpy.c strncpy
+4 libc-top-half/musl/src/string/strndup.c strndup
+4 libc-top-half/musl/src/string/strnlen.c strnlen
+4 libc-top-half/musl/src/string/strpbrk.c strpbrk
+4 libc-top-half/musl/src/string/strrchr.c strrchr
+4 libc-top-half/musl/src/string/strsep.c strsep
+4 libc-top-half/musl/src/string/strspn.c strspn
+4 libc-top-half/musl/src/string/strstr.c strstr
+4 libc-top-half/musl/src/string/strtok.c strtok
+4 libc-top-half/musl/src/string/strtok_r.c strtok_r
+4 libc-top-half/musl/src/string/strverscmp.c strverscmp
+4 libc-top-half/musl/src/string/swab.c swab
+4 libc-top-half/musl/src/string/wcpcpy.c wcpcpy
+4 libc-top-half/musl/src/string/wcpncpy.c wcpncpy
+4 libc-top-half/musl/src/string/wcscasecmp.c wcscasecmp
+4 libc-top-half/musl/src/string/wcscasecmp_l.c wcscasecmp_l
+4 libc-top-half/musl/src/string/wcscat.c wcscat
+4 libc-top-half/musl/src/string/wcschr.c wcschr
+4 libc-top-half/musl/src/string/wcscmp.c wcscmp
+4 libc-top-half/musl/src/string/wcscpy.c wcscpy
+4 libc-top-half/musl/src/string/wcscspn.c wcscspn
+4 libc-top-half/musl/src/string/wcsdup.c wcsdup
+4 libc-top-half/musl/src/string/wcslen.c wcslen
+4 libc-top-half/musl/src/string/wcsncasecmp.c wcsncasecmp
+4 libc-top-half/musl/src/string/wcsncasecmp_l.c wcsncasecmp_l
+4 libc-top-half/musl/src/string/wcsncat.c wcsncat
+4 libc-top-half/musl/src/string/wcsncmp.c wcsncmp
+4 libc-top-half/musl/src/string/wcsncpy.c wcsncpy
+4 libc-top-half/musl/src/string/wcsnlen.c wcsnlen
+4 libc-top-half/musl/src/string/wcspbrk.c wcspbrk
+4 libc-top-half/musl/src/string/wcsrchr.c wcsrchr
+4 libc-top-half/musl/src/string/wcsspn.c wcsspn
+4 libc-top-half/musl/src/string/wcsstr.c wcsstr
+4 libc-top-half/musl/src/string/wcstok.c wcstok
+4 libc-top-half/musl/src/string/wcswcs.c wcswcs
+4 libc-top-half/musl/src/string/wmemchr.c wmemchr
+4 libc-top-half/musl/src/string/wmemcmp.c wmemcmp
+4 libc-top-half/musl/src/string/wmemcpy.c wmemcpy
+4 libc-top-half/musl/src/string/wmemmove.c wmemmove
+4 libc-top-half/musl/src/string/wmemset.c wmemset
+4 libc-top-half/musl/src/thread/single-threaded/futex.c __wasilibc_futex_wait __wasilibc_futex_wake
+4 libc-top-half/musl/src/thread/single-threaded/pthread_create.c __acquire_ptc __pthread_create __release_ptc pthread_create
+4 libc-top-half/musl/src/thread/single-threaded/pthread_detach.c pthread_detach thrd_detach
+4 libc-top-half/musl/src/thread/single-threaded/pthread_join.c __pthread_join pthread_join pthread_timedjoin_np pthread_tryjoin_np
+4 libc-top-half/musl/src/internal/floatscan.c __floatscan
+4 libc-top-half/musl/src/stdio/vfprintf.c vfprintf
+4 libc-top-half/musl/src/stdio/vfscanf.c __isoc99_vfscanf vfscanf
+4 libc-top-half/musl/src/stdio/vfwprintf.c vfwprintf
+4 libc-top-half/musl/src/stdlib/strtod.c strtod strtof strtold
+4 libc-top-half/musl/src/stdlib/wcstod.c wcstod wcstof wcstold
+4 libc-top-half/musl/src/string/memcpy.c memcpy
+4 libc-top-half/musl/src/string/memmove.c memmove
+4 libc-top-half/musl/src/string/memset.c memset
+4 libc-top-half/musl/src/misc/dl.c dlclose dlerror dlopen dlsym
