@@ -1,0 +1,23 @@
+// Files and folders, as POSIX has them.
+import std.ffi.c_str;
+import std.io.stdio.print;
+import "dirent.h" link "c";
+import "fcntl.h";
+import "sys/stat.h";
+import "unistd.h";
+
+def main(): int {
+    let here: vector u8 = nul_terminated_bytes_from_text(".");
+    unsafe {
+        let folder: *mutable DIR = opendir(&here[0]);
+        if (folder as u64 == 0) { return 1; };
+        let names: mutable int = 0;
+        while (readdir(folder) as u64 != 0) { names := names + 1; }
+        if (closedir(folder) != 0) { return 2; };
+        if (access(&here[0], R_OK) != 0) { return 3; };
+        let missing: vector u8 = nul_terminated_bytes_from_text("no such file");
+        if (access(&missing[0], F_OK) == 0) { return 4; };
+        if (names > 0) { print("names"); } else { print("empty"); };
+    }
+    return 0;
+}

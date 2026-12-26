@@ -1,0 +1,73 @@
+# The package's own files, and programs that use C built with it for every target it is
+# for, on a machine of another system or with that system's C files left out.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  # The SultanC release that builds and tests the package: the only setting to
+  # change when a new one is published.
+  SULTANC_VERSION: "0.1.2"
+  SUPAX_LANG: en
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+          path: packages/c_wasi
+
+      - name: Install SultanC and Supax
+        run: |
+          name="sultanc-$SULTANC_VERSION-x86_64-linux"
+          url="https://github.com/sultan-language/sultanc/releases/download/$SULTANC_VERSION"
+          mkdir "$RUNNER_TEMP/toolchain"
+          cd "$RUNNER_TEMP/toolchain"
+          for file in "$name.tar.gz" SHA256SUMS.txt; do
+            curl --proto '=https' --fail --silent --show-error --location --retry 3 --remote-name "$url/$file"
+          done
+          sha256sum --check --ignore-missing SHA256SUMS.txt
+          tar -xzf "$name.tar.gz"
+          echo "$PWD/$name/bin" >> "$GITHUB_PATH"
+
+      - name: Format
+        working-directory: packages/c_wasi
+        run: supax fmt --check
+
+      - name: Programs
+        env:
+          SULTANC_C_PACKAGES: ${{ github.workspace }}/packages
+        run: |
+          mkdir build
+          for target in wasm32-wasi; do
+            for source in packages/c_wasi/tests/programs/*.sn; do
+              echo "$target $source"
+              sultanc --lang=en --target "$target" "$source" -o "build/$(basename "$source" .sn)-$target"
+            done
+          done
+
+      - name: Run
+        run: |
+          for program in build/*; do
+            echo "$program"
+            node --no-warnings -e '
+              const { WASI } = require("node:wasi");
+              const wasi = new WASI({ version: "preview1", args: ["program"], preopens: { ".": "." } });
+              WebAssembly.instantiate(require("node:fs").readFileSync(process.argv[1]), wasi.getImportObject())
+                .then(({ instance }) => process.exit(wasi.start(instance)));
+            ' "$program"
+          done

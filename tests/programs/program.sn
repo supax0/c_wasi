@@ -1,0 +1,53 @@
+// What most programs use of the C library: output, memory, text, numbers,
+// time, sorting with a callback, and what runs at the program's end.
+import std.ffi.c_str;
+import "errno.h" link "c";
+import "math.h";
+import "stdio.h";
+import "stdlib.h";
+import "string.h";
+import "time.h";
+
+@@c_abi
+def by_value(first: *i32, second: *i32): i32 {
+    unsafe {
+        if (*first < *second) { return -1; };
+        if (*first > *second) { return 1; };
+        return 0;
+    }
+}
+
+@@c_abi
+def at_end(): unit {
+    unsafe {
+        let text: vector u8 = nul_terminated_bytes_from_text("end");
+        let _written: i32 = puts(&text[0]);
+    }
+}
+
+def main(): int {
+    let numbers: mutable vector i32 = [5, 1, 4, 2, 3];
+    unsafe {
+        if (atexit(c_function_address(at_end) as size_t) != 0) { return 1; };
+        let first_number: *mutable i32 = &mutable numbers[0];
+        qsort(first_number as *mutable unit, 5, 4, c_function_address(by_value) as size_t);
+        if (numbers[0] != 1 || numbers[4] != 5) { return 2; };
+
+        if (fabs(sqrt(2.0) - 1.41421356) > 0.00000001) { return 3; };
+        let text: vector u8 = nul_terminated_bytes_from_text("written by C");
+        let copy: *mutable unit = malloc(strlen(&text[0]) + 1);
+        if (copy as u64 == 0) { return 4; };
+        let _place: *mutable u8 = strcpy(copy as *mutable u8, &text[0]);
+        let _written: i32 = puts(copy as *u8);
+        free(copy);
+
+        let start: time_t = 0;
+        let parts: *mutable tm = gmtime(&start);
+        if (parts as u64 == 0 || (*parts).tm_year != 70) { return 5; };
+
+        let name: vector u8 = nul_terminated_bytes_from_text("no such file");
+        let mode: vector u8 = nul_terminated_bytes_from_text("r");
+        if (fopen(&name[0], &mode[0]) as u64 != 0) { return 6; };
+    }
+    return 0;
+}
