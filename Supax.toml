@@ -1,0 +1,13 @@
+[package]
+name = "c_wasi"
+version = "0.1.2"
+description = "The C library of WASI for building C programs for WebAssembly"
+license = "Apache-2.0 WITH LLVM-exception AND MIT AND CC0-1.0"
+repository = "https://github.com/supax0/c_wasi"
+
+[package.names]
+ar = "سي_واسي"
+
+[dependencies]
+
+[lib]

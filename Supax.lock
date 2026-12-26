@@ -1,0 +1,7 @@
+# يكتب سوباكس هذا الملف تلقائيا؛ لا تعدّله يدويا. Written by Supax; do not edit by hand.
+version = 1
+
+[[package]]
+name = "c_wasi"
+version = "0.1.2"
+source = "root"
